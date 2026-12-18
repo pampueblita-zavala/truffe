@@ -6,7 +6,7 @@ Version 1, construite le 7 décembre 2026 avec Claude Code, pour mon propre usag
 
 ## Pourquoi
 
-Je fais tourner plusieurs agents en parallèle : veille d'offres, préparation de dossiers, projets de code. Ils restaient bloqués sur une demande d'autorisation pendant des heures sans que je le voie. Je ne voulais ni son ni notification de plus, juste un endroit où regarder.
+Je fais tourner plusieurs agents en parallèle, pour moi ou pour des projets clients. Ils restaient bloqués sur une demande d'autorisation pendant des heures sans que je le voie. Je ne voulais ni son ni notification de plus, juste un endroit où regarder.
 
 ## Ce qu'il montre
 
